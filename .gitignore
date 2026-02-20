@@ -1,0 +1,9 @@
+artificates/similarity.pkl
+artificates/similarity.pkl
+*.pkl
+*.pkl
+*.zip
+__pycache__/
+.env
+artifacts/
+artificates/
